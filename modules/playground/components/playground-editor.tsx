@@ -477,7 +477,11 @@ export const PlaygroundEditor = ({
       }
 
       // Trigger new suggestion if appropriate (simplified)
-      if (!currentSuggestionRef.current && !suggestionLoading && !suggestionAcceptedRef.current) {
+      if (
+        !currentSuggestionRef.current &&
+        !suggestionLoading &&
+        !suggestionAcceptedRef.current
+      ) {
         // Clear any existing timeout
         if (suggestionTimeoutRef.current) {
           clearTimeout(suggestionTimeoutRef.current);

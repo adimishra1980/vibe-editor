@@ -1,5 +1,7 @@
 # ⚡ Vibe Editor
 
+Demo Video - https://www.linkedin.com/feed/update/urn:li:activity:7518726867244380160/
+
 > An intelligent, in-browser AI-powered code playground and development environment built with Next.js, WebContainers, Monaco Editor, and local AI (Ollama).
 
 **Vibe Editor** provides a full-stack, browser-based coding experience similar to StackBlitz or CodeSandbox, elevated with an integrated AI Copilot for smart inline completions and an AI coding chat assistant powered completely on your local machine.
